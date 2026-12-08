@@ -20,7 +20,7 @@ STRIDE_DAYS = 7         # New window starts every 7 days.
 MIN_ACTIVE  = 12        # Skip windows with fewer active days than this.
 MIN_SPAN    = 16        # (Or) skip whose first-to-last active day span is shorter than this.
 
-OVERSAMPLE         = True         # True = repeat insider windows in the TRAINING set only
+OVERSAMPLE         = False         # True = repeat insider windows in the TRAINING set only
 OVERSAMPLE_FACTORS = [10, 10, 30]  # Scenario 1, 2, 3 (Only when OVERSAMPLE=True.)
 
 SEED = 4 # Seed for the same split/shuffle per run.
