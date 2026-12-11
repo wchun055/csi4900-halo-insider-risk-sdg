@@ -54,11 +54,7 @@ You can follow the instructions above generally to run on a cluster. You will ne
 
 For training and testing, there are ```.slurm``` files (```train.slurm``` and ```test.slurm``` respectively) in ```cluster/```.
 
-## Other Notes
-### Other Files
-**```local_print_dataset.py```**
-
-###Original Files
+## Original Files
 Original HALO files were not removed from the repository. Instead they were moved to ```continuous_variables/``` and ```original_halo/```. For this project, they do not need to be used/looked at.
 
 Below is the orignal README.md content.
